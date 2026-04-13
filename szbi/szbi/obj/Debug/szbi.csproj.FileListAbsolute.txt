@@ -1,0 +1,12 @@
+H:\Asztali alkalmazások\szbi\szbi\bin\Debug\szbi.exe.config
+H:\Asztali alkalmazások\szbi\szbi\bin\Debug\szbi.exe
+H:\Asztali alkalmazások\szbi\szbi\bin\Debug\szbi.pdb
+H:\Asztali alkalmazások\szbi\szbi\obj\Debug\szbi.csproj.AssemblyReference.cache
+H:\Asztali alkalmazások\szbi\szbi\obj\Debug\szbi.Form1.resources
+H:\Asztali alkalmazások\szbi\szbi\obj\Debug\szbi.Properties.Resources.resources
+H:\Asztali alkalmazások\szbi\szbi\obj\Debug\szbi.csproj.GenerateResource.cache
+H:\Asztali alkalmazások\szbi\szbi\obj\Debug\szbi.csproj.CoreCompileInputs.cache
+H:\Asztali alkalmazások\szbi\szbi\obj\Debug\szbi.exe
+H:\Asztali alkalmazások\szbi\szbi\obj\Debug\szbi.pdb
+H:\Asztali alkalmazások\szbi\szbi\obj\Debug\szbi.exe.config
+H:\Asztali alkalmazások\szbi\szbi\obj\Debug\szbi.tizenegyA.resources
